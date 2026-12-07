@@ -1,0 +1,174 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24784 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ---------------------< mn.edu.must.sqat:lab11-pit >---------------------
+[INFO] Building lab11-pit 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ lab11-pit ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] argLine set to "-javaagent:/Users/macbook/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/macbook/MUST/Softwarequality asurance & testing/Lab11/lab11-pit/target/jacoco.exec"
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ lab11-pit ---
+[INFO] skip non existing resourceDirectory /Users/macbook/MUST/Softwarequality asurance & testing/Lab11/lab11-pit/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ lab11-pit ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ lab11-pit ---
+[INFO] skip non existing resourceDirectory /Users/macbook/MUST/Softwarequality asurance & testing/Lab11/lab11-pit/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ lab11-pit ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- pitest:1.16.1:mutationCoverage (default-cli) @ lab11-pit ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Loaded 50 auto-discovered prefixes for remote repository ow2-snapshot (prefixes-ow2-snapshot.txt)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar
+Progress (1): 0.5/658 kBProgress (1): 1.9/658 kBProgress (1): 3.3/658 kBProgress (1): 4.7/658 kBProgress (1): 6.0/658 kBProgress (1): 7.4/658 kBProgress (1): 8.2/658 kBProgress (1): 9.6/658 kBProgress (1): 11/658 kB Progress (1): 12/658 kBProgress (1): 14/658 kBProgress (1): 15/658 kBProgress (1): 16/658 kBProgress (1): 18/658 kBProgress (1): 19/658 kBProgress (1): 21/658 kBProgress (1): 22/658 kBProgress (1): 23/658 kBProgress (1): 25/658 kBProgress (1): 26/658 kBProgress (1): 27/658 kBProgress (1): 29/658 kBProgress (1): 30/658 kBProgress (1): 31/658 kBProgress (1): 33/658 kBProgress (1): 34/658 kBProgress (1): 36/658 kBProgress (1): 37/658 kBProgress (1): 38/658 kBProgress (1): 40/658 kBProgress (1): 41/658 kBProgress (1): 42/658 kBProgress (1): 44/658 kBProgress (1): 45/658 kBProgress (1): 46/658 kBProgress (1): 48/658 kBProgress (1): 49/658 kBProgress (1): 51/658 kBProgress (1): 52/658 kBProgress (1): 53/658 kBProgress (1): 55/658 kBProgress (1): 57/658 kBProgress (1): 62/658 kBProgress (1): 66/658 kBProgress (1): 70/658 kBProgress (1): 74/658 kBProgress (1): 78/658 kBProgress (1): 83/658 kBProgress (1): 87/658 kBProgress (1): 91/658 kBProgress (1): 95/658 kBProgress (1): 100/658 kBProgress (1): 104/658 kBProgress (1): 108/658 kBProgress (1): 112/658 kBProgress (1): 117/658 kBProgress (1): 121/658 kBProgress (1): 123/658 kBProgress (1): 127/658 kBProgress (1): 131/658 kBProgress (1): 136/658 kBProgress (1): 140/658 kBProgress (1): 144/658 kBProgress (1): 148/658 kBProgress (1): 152/658 kBProgress (1): 157/658 kBProgress (1): 161/658 kBProgress (1): 165/658 kBProgress (1): 169/658 kBProgress (1): 174/658 kBProgress (1): 178/658 kBProgress (1): 182/658 kBProgress (1): 186/658 kBProgress (1): 188/658 kBProgress (1): 193/658 kBProgress (1): 197/658 kBProgress (1): 201/658 kBProgress (1): 205/658 kBProgress (1): 210/658 kBProgress (1): 214/658 kBProgress (1): 218/658 kBProgress (1): 234/658 kBProgress (1): 251/658 kBProgress (1): 267/658 kBProgress (1): 284/658 kBProgress (1): 300/658 kBProgress (1): 316/658 kBProgress (1): 319/658 kBProgress (1): 336/658 kBProgress (1): 352/658 kBProgress (1): 369/658 kBProgress (1): 385/658 kBProgress (1): 401/658 kBProgress (1): 418/658 kBProgress (1): 434/658 kBProgress (1): 451/658 kBProgress (1): 467/658 kBProgress (1): 483/658 kBProgress (1): 500/658 kBProgress (1): 516/658 kBProgress (1): 532/658 kBProgress (1): 541/658 kBProgress (1): 549/658 kBProgress (1): 565/658 kBProgress (1): 582/658 kBProgress (1): 598/658 kBProgress (1): 614/658 kBProgress (1): 631/658 kBProgress (1): 647/658 kBProgress (1): 658 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar (658 kB at 3.5 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/antlr/antlr/2.7.7/antlr-2.7.7.jar
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.17.0/jackson-core-2.17.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.17.0/jackson-annotations-2.17.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.17.0/jackson-databind-2.17.0.jar
+Progress (1): 3.2/445 kBProgress (1): 11/445 kB Progress (1): 28/445 kBProgress (1): 44/445 kBProgress (1): 61/445 kBProgress (1): 66/445 kBProgress (1): 82/445 kBProgress (1): 98/445 kBProgress (1): 115/445 kBProgress (1): 131/445 kBProgress (1): 147/445 kBProgress (1): 164/445 kBProgress (1): 180/445 kBProgress (1): 197/445 kBProgress (1): 205/445 kBProgress (1): 221/445 kBProgress (1): 238/445 kBProgress (1): 254/445 kBProgress (1): 270/445 kBProgress (1): 287/445 kBProgress (1): 303/445 kBProgress (1): 319/445 kBProgress (1): 336/445 kBProgress (1): 352/445 kBProgress (1): 369/445 kBProgress (1): 385/445 kBProgress (1): 401/445 kBProgress (1): 418/445 kBProgress (1): 434/445 kBProgress (1): 445 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/antlr/antlr/2.7.7/antlr-2.7.7.jar (445 kB at 11 MB/s)
+Progress (1): 0.9/582 kBProgress (1): 2.3/582 kBProgress (1): 3.6/582 kBProgress (1): 5.0/582 kBProgress (1): 6.4/582 kBProgress (1): 7.7/582 kBProgress (1): 9.1/582 kBProgress (2): 9.1/582 kB | 0.9/78 kBProgress (2): 10/582 kB | 0.9/78 kB Progress (2): 10/582 kB | 2.3/78 kBProgress (2): 12/582 kB | 2.3/78 kBProgress (2): 12/582 kB | 3.6/78 kBProgress (2): 13/582 kB | 3.6/78 kBProgress (2): 15/582 kB | 3.6/78 kBProgress (2): 16/582 kB | 3.6/78 kBProgress (2): 17/582 kB | 3.6/78 kBProgress (2): 19/582 kB | 3.6/78 kBProgress (2): 20/582 kB | 3.6/78 kBProgress (2): 20/582 kB | 5.0/78 kBProgress (2): 21/582 kB | 5.0/78 kBProgress (2): 23/582 kB | 5.0/78 kBProgress (2): 23/582 kB | 6.4/78 kBProgress (2): 24/582 kB | 6.4/78 kBProgress (2): 24/582 kB | 7.7/78 kBProgress (2): 25/582 kB | 7.7/78 kBProgress (2): 25/582 kB | 9.1/78 kBProgress (2): 26/582 kB | 9.1/78 kBProgress (2): 26/582 kB | 10/78 kB Progress (2): 27/582 kB | 10/78 kBProgress (2): 27/582 kB | 12/78 kBProgress (2): 29/582 kB | 12/78 kBProgress (2): 29/582 kB | 13/78 kBProgress (2): 30/582 kB | 13/78 kBProgress (2): 30/582 kB | 15/78 kBProgress (2): 31/582 kB | 15/78 kBProgress (2): 31/582 kB | 16/78 kBProgress (2): 33/582 kB | 16/78 kBProgress (2): 33/582 kB | 17/78 kBProgress (2): 34/582 kB | 17/78 kBProgress (2): 34/582 kB | 19/78 kBProgress (2): 36/582 kB | 19/78 kBProgress (2): 36/582 kB | 20/78 kBProgress (2): 37/582 kB | 20/78 kBProgress (2): 37/582 kB | 21/78 kBProgress (2): 38/582 kB | 21/78 kBProgress (2): 38/582 kB | 23/78 kBProgress (2): 40/582 kB | 23/78 kBProgress (2): 40/582 kB | 24/78 kBProgress (2): 41/582 kB | 24/78 kBProgress (2): 41/582 kB | 25/78 kBProgress (2): 42/582 kB | 25/78 kBProgress (2): 42/582 kB | 26/78 kBProgress (2): 44/582 kB | 26/78 kBProgress (2): 44/582 kB | 27/78 kBProgress (2): 45/582 kB | 27/78 kBProgress (2): 45/582 kB | 29/78 kBProgress (2): 46/582 kB | 29/78 kBProgress (2): 46/582 kB | 30/78 kBProgress (2): 48/582 kB | 30/78 kBProgress (2): 48/582 kB | 31/78 kBProgress (2): 48/582 kB | 33/78 kBProgress (2): 49/582 kB | 33/78 kBProgress (2): 51/582 kB | 33/78 kBProgress (2): 51/582 kB | 34/78 kBProgress (2): 52/582 kB | 34/78 kBProgress (2): 52/582 kB | 36/78 kBProgress (2): 53/582 kB | 36/78 kBProgress (2): 53/582 kB | 37/78 kBProgress (2): 55/582 kB | 37/78 kBProgress (2): 55/582 kB | 38/78 kBProgress (2): 55/582 kB | 40/78 kBProgress (2): 55/582 kB | 41/78 kBProgress (2): 55/582 kB | 42/78 kBProgress (2): 55/582 kB | 44/78 kBProgress (2): 59/582 kB | 44/78 kBProgress (2): 59/582 kB | 45/78 kBProgress (2): 63/582 kB | 45/78 kBProgress (2): 67/582 kB | 45/78 kBProgress (2): 67/582 kB | 46/78 kBProgress (2): 67/582 kB | 48/78 kBProgress (2): 67/582 kB | 49/78 kBProgress (2): 67/582 kB | 51/78 kBProgress (2): 67/582 kB | 52/78 kBProgress (2): 67/582 kB | 53/78 kBProgress (2): 67/582 kB | 55/78 kBProgress (2): 67/582 kB | 57/78 kBProgress (2): 67/582 kB | 62/78 kBProgress (2): 67/582 kB | 66/78 kBProgress (2): 72/582 kB | 66/78 kBProgress (2): 76/582 kB | 66/78 kBProgress (2): 80/582 kB | 66/78 kBProgress (2): 80/582 kB | 70/78 kBProgress (2): 84/582 kB | 70/78 kBProgress (2): 84/582 kB | 74/78 kBProgress (3): 84/582 kB | 74/78 kB | 0/1.6 MBProgress (3): 89/582 kB | 74/78 kB | 0/1.6 MBProgress (3): 89/582 kB | 78/78 kB | 0/1.6 MBProgress (3): 89/582 kB | 78/78 kB | 0/1.6 MBProgress (3): 89/582 kB | 78 kB | 0/1.6 MB   Progress (3): 89/582 kB | 78 kB | 0/1.6 MBProgress (3): 93/582 kB | 78 kB | 0/1.6 MBProgress (3): 93/582 kB | 78 kB | 0/1.6 MBProgress (3): 93/582 kB | 78 kB | 0/1.6 MBProgress (3): 97/582 kB | 78 kB | 0/1.6 MBProgress (3): 97/582 kB | 78 kB | 0/1.6 MBProgress (3): 97/582 kB | 78 kB | 0/1.6 MBProgress (3): 101/582 kB | 78 kB | 0/1.6 MBProgress (3): 101/582 kB | 78 kB | 0/1.6 MBProgress (3): 101/582 kB | 78 kB | 0/1.6 MBProgress (3): 105/582 kB | 78 kB | 0/1.6 MBProgress (3): 105/582 kB | 78 kB | 0/1.6 MBProgress (3): 105/582 kB | 78 kB | 0/1.6 MBProgress (3): 110/582 kB | 78 kB | 0/1.6 MBProgress (3): 110/582 kB | 78 kB | 0/1.6 MB                                           Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.17.0/jackson-annotations-2.17.0.jar (78 kB at 1.4 MB/s)
+Progress (2): 110/582 kB | 0/1.6 MBProgress (2): 114/582 kB | 0/1.6 MBProgress (2): 114/582 kB | 0/1.6 MBProgress (2): 114/582 kB | 0/1.6 MBProgress (2): 118/582 kB | 0/1.6 MBProgress (2): 118/582 kB | 0/1.6 MBProgress (2): 118/582 kB | 0/1.6 MBProgress (2): 122/582 kB | 0/1.6 MBProgress (2): 123/582 kB | 0/1.6 MBProgress (2): 123/582 kB | 0/1.6 MBProgress (2): 123/582 kB | 0/1.6 MBProgress (2): 123/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0/1.6 MBProgress (2): 127/582 kB | 0.1/1.6 MBProgress (2): 127/582 kB | 0.1/1.6 MBProgress (2): 127/582 kB | 0.1/1.6 MBProgress (2): 127/582 kB | 0.1/1.6 MBProgress (2): 127/582 kB | 0.1/1.6 MBProgress (2): 127/582 kB | 0.1/1.6 MBProgress (2): 127/582 kB | 0.1/1.6 MBProgress (2): 131/582 kB | 0.1/1.6 MBProgress (2): 136/582 kB | 0.1/1.6 MBProgress (2): 140/582 kB | 0.1/1.6 MBProgress (2): 140/582 kB | 0.1/1.6 MBProgress (2): 144/582 kB | 0.1/1.6 MBProgress (2): 144/582 kB | 0.1/1.6 MBProgress (2): 148/582 kB | 0.1/1.6 MBProgress (2): 148/582 kB | 0.1/1.6 MBProgress (2): 152/582 kB | 0.1/1.6 MBProgress (2): 152/582 kB | 0.1/1.6 MBProgress (2): 157/582 kB | 0.1/1.6 MBProgress (2): 161/582 kB | 0.1/1.6 MBProgress (2): 165/582 kB | 0.1/1.6 MBProgress (2): 169/582 kB | 0.1/1.6 MBProgress (2): 174/582 kB | 0.1/1.6 MBProgress (2): 178/582 kB | 0.1/1.6 MBProgress (2): 182/582 kB | 0.1/1.6 MBProgress (2): 186/582 kB | 0.1/1.6 MBProgress (2): 191/582 kB | 0.1/1.6 MBProgress (2): 195/582 kB | 0.1/1.6 MBProgress (2): 199/582 kB | 0.1/1.6 MBProgress (2): 203/582 kB | 0.1/1.6 MBProgress (2): 203/582 kB | 0.1/1.6 MBProgress (2): 207/582 kB | 0.1/1.6 MBProgress (2): 207/582 kB | 0.1/1.6 MBProgress (2): 212/582 kB | 0.1/1.6 MBProgress (2): 216/582 kB | 0.1/1.6 MBProgress (2): 220/582 kB | 0.1/1.6 MBProgress (2): 220/582 kB | 0.1/1.6 MBProgress (2): 237/582 kB | 0.1/1.6 MBProgress (2): 237/582 kB | 0.1/1.6 MBProgress (2): 237/582 kB | 0.1/1.6 MBProgress (2): 237/582 kB | 0.1/1.6 MBProgress (2): 237/582 kB | 0.1/1.6 MBProgress (2): 237/582 kB | 0.1/1.6 MBProgress (2): 237/582 kB | 0.1/1.6 MBProgress (2): 253/582 kB | 0.1/1.6 MBProgress (2): 253/582 kB | 0.1/1.6 MBProgress (2): 254/582 kB | 0.1/1.6 MBProgress (2): 254/582 kB | 0.1/1.6 MBProgress (2): 254/582 kB | 0.1/1.6 MBProgress (2): 254/582 kB | 0.1/1.6 MBProgress (2): 270/582 kB | 0.1/1.6 MBProgress (2): 287/582 kB | 0.1/1.6 MBProgress (2): 303/582 kB | 0.1/1.6 MBProgress (2): 319/582 kB | 0.1/1.6 MBProgress (2): 336/582 kB | 0.1/1.6 MBProgress (2): 336/582 kB | 0.1/1.6 MBProgress (2): 336/582 kB | 0.1/1.6 MBProgress (2): 352/582 kB | 0.1/1.6 MBProgress (2): 352/582 kB | 0.1/1.6 MBProgress (2): 352/582 kB | 0.2/1.6 MBProgress (2): 352/582 kB | 0.2/1.6 MBProgress (2): 352/582 kB | 0.2/1.6 MBProgress (2): 352/582 kB | 0.2/1.6 MBProgress (2): 352/582 kB | 0.2/1.6 MBProgress (2): 352/582 kB | 0.2/1.6 MBProgress (2): 352/582 kB | 0.2/1.6 MBProgress (2): 369/582 kB | 0.2/1.6 MBProgress (2): 369/582 kB | 0.2/1.6 MBProgress (2): 369/582 kB | 0.2/1.6 MBProgress (2): 385/582 kB | 0.2/1.6 MBProgress (2): 385/582 kB | 0.2/1.6 MBProgress (2): 385/582 kB | 0.2/1.6 MBProgress (2): 401/582 kB | 0.2/1.6 MBProgress (2): 401/582 kB | 0.2/1.6 MBProgress (2): 401/582 kB | 0.2/1.6 MBProgress (2): 401/582 kB | 0.2/1.6 MBProgress (2): 401/582 kB | 0.2/1.6 MBProgress (2): 418/582 kB | 0.2/1.6 MBProgress (2): 418/582 kB | 0.2/1.6 MBProgress (2): 418/582 kB | 0.2/1.6 MBProgress (2): 434/582 kB | 0.2/1.6 MBProgress (2): 451/582 kB | 0.2/1.6 MBProgress (2): 467/582 kB | 0.2/1.6 MBProgress (2): 467/582 kB | 0.2/1.6 MBProgress (2): 471/582 kB | 0.2/1.6 MBProgress (2): 471/582 kB | 0.2/1.6 MBProgress (2): 487/582 kB | 0.2/1.6 MBProgress (2): 487/582 kB | 0.3/1.6 MBProgress (2): 504/582 kB | 0.3/1.6 MBProgress (2): 520/582 kB | 0.3/1.6 MBProgress (2): 537/582 kB | 0.3/1.6 MBProgress (2): 537/582 kB | 0.3/1.6 MBProgress (2): 553/582 kB | 0.3/1.6 MBProgress (2): 553/582 kB | 0.3/1.6 MBProgress (2): 569/582 kB | 0.3/1.6 MBProgress (2): 582 kB | 0.3/1.6 MB                                     Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.17.0/jackson-core-2.17.0.jar (582 kB at 5.9 MB/s)
+Progress (1): 0.3/1.6 MBProgress (1): 0.3/1.6 MBProgress (1): 0.3/1.6 MBProgress (1): 0.4/1.6 MBProgress (1): 0.4/1.6 MBProgress (1): 0.4/1.6 MBProgress (1): 0.4/1.6 MBProgress (1): 0.4/1.6 MBProgress (1): 0.4/1.6 MBProgress (1): 0.5/1.6 MBProgress (1): 0.5/1.6 MBProgress (1): 0.5/1.6 MBProgress (1): 0.5/1.6 MBProgress (1): 0.5/1.6 MBProgress (1): 0.5/1.6 MBProgress (1): 0.6/1.6 MBProgress (1): 0.6/1.6 MBProgress (1): 0.6/1.6 MBProgress (1): 0.6/1.6 MBProgress (1): 0.6/1.6 MBProgress (1): 0.6/1.6 MBProgress (1): 0.7/1.6 MBProgress (1): 0.7/1.6 MBProgress (1): 0.7/1.6 MBProgress (1): 0.7/1.6 MBProgress (1): 0.7/1.6 MBProgress (1): 0.7/1.6 MBProgress (1): 0.8/1.6 MBProgress (1): 0.8/1.6 MBProgress (1): 0.8/1.6 MBProgress (1): 0.8/1.6 MBProgress (1): 0.8/1.6 MBProgress (1): 0.8/1.6 MBProgress (1): 0.9/1.6 MBProgress (1): 0.9/1.6 MBProgress (1): 0.9/1.6 MBProgress (1): 0.9/1.6 MBProgress (1): 0.9/1.6 MBProgress (1): 0.9/1.6 MBProgress (1): 1.0/1.6 MBProgress (1): 1.0/1.6 MBProgress (1): 1.0/1.6 MBProgress (1): 1.0/1.6 MBProgress (1): 1.0/1.6 MBProgress (1): 1.0/1.6 MBProgress (1): 1.0/1.6 MBProgress (1): 1.1/1.6 MBProgress (1): 1.1/1.6 MBProgress (1): 1.1/1.6 MBProgress (1): 1.1/1.6 MBProgress (1): 1.1/1.6 MBProgress (1): 1.1/1.6 MBProgress (1): 1.2/1.6 MBProgress (1): 1.2/1.6 MBProgress (1): 1.2/1.6 MBProgress (1): 1.2/1.6 MBProgress (1): 1.2/1.6 MBProgress (1): 1.2/1.6 MBProgress (1): 1.3/1.6 MBProgress (1): 1.3/1.6 MBProgress (1): 1.3/1.6 MBProgress (1): 1.3/1.6 MBProgress (1): 1.3/1.6 MBProgress (1): 1.3/1.6 MBProgress (1): 1.4/1.6 MBProgress (1): 1.4/1.6 MBProgress (1): 1.4/1.6 MBProgress (1): 1.4/1.6 MBProgress (1): 1.4/1.6 MBProgress (1): 1.4/1.6 MBProgress (1): 1.4/1.6 MBProgress (1): 1.5/1.6 MBProgress (1): 1.5/1.6 MBProgress (1): 1.5/1.6 MBProgress (1): 1.5/1.6 MBProgress (1): 1.5/1.6 MBProgress (1): 1.5/1.6 MBProgress (1): 1.6/1.6 MBProgress (1): 1.6/1.6 MBProgress (1): 1.6/1.6 MBProgress (1): 1.6/1.6 MBProgress (1): 1.6/1.6 MBProgress (1): 1.6/1.6 MBProgress (1): 1.6 MB                        Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.17.0/jackson-databind-2.17.0.jar (1.6 MB at 5.6 MB/s)
+[INFO] Root dir is : /Users/macbook/MUST/Softwarequality asurance & testing/Lab11/lab11-pit
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.10.2 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/macbook/MUST/Softwarequality asurance & testing/Lab11/lab11-pit/target/classes
+[INFO] Replacing properties in argLine "-javaagent:/Users/macbook/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/macbook/MUST/Softwarequality asurance & testing/Lab11/lab11-pit/target/jacoco.exec"
+4:30:33 PM PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+4:30:33 PM PIT >> INFO : Created 1 mutation test units in pre scan
+4:30:34 PM PIT >> INFO : Sending 2 test classes to minion
+4:30:34 PM PIT >> INFO : Sent tests to minion
+/-\|/-4:30:34 PM PIT >> INFO : Calculated coverage in 0 seconds.
+4:30:34 PM PIT >> INFO : Created 1 mutation test units
+/4:30:35 PM PIT >> INFO : Completed in 1 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+>> Generated 14 Killed 5 (36%)
+> KILLED 5 SURVIVED 9 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 4 Killed 0 (0%)
+> KILLED 0 SURVIVED 4 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 14 Killed 1 (7%)
+> KILLED 1 SURVIVED 13 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+>> Generated 1 Killed 0 (0%)
+> KILLED 0 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+>> Generated 3 Killed 2 (67%)
+> KILLED 2 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+>> Generated 14 Killed 4 (29%)
+> KILLED 4 SURVIVED 10 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 5 Killed 3 (60%)
+> KILLED 3 SURVIVED 2 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+>> Generated 5 Killed 0 (0%)
+> KILLED 0 SURVIVED 5 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+>> Generated 3 Killed 2 (67%)
+> KILLED 2 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : < 1 second
+> build mutation tests : < 1 second
+> run mutation analysis : 1 seconds
+--------------------------------------------------------------------------------
+> Total  : 1 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 25/25 (100%)
+>> Generated 63 mutations Killed 17 (27%)
+>> Mutations with no coverage 0. Test strength 27%
+>> Ran 95 tests (1.51 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.677 s
+[INFO] Finished at: 2026-12-07T16:30:35+08:00
+[INFO] ------------------------------------------------------------------------
