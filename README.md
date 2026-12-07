@@ -211,3 +211,111 @@ C хэсэгт гараар үзүүлэв.
 | Эхний | 6 | 17 / 63 | 27% |
 | B1 | 6 | 45 / 63 | 71% |
 | B2 | 10 | **63 / 63** | **100%** |
+---
+
+## C. Гараар мутант үүсгэх
+
+### C.1. Мутант 1 — баригдсан (killed)
+
+`scholarship()`-ийн эхний нөхцөлийг түр `>=`-ээс `>` болгов:
+
+```diff
+-        if (gpa >= 3.8 && credits >= 15) return 100;
++        if (gpa > 3.8 && credits >= 15) return 100;
+```
+
+`mvn test` (`results/mvn-test-manual-mutant.txt`):
+
+```
+Tests run: 10, Failures: 2, Errors: 0, Skipped: 0
+scholarship_gpaBoundaries:90  expected: <100> but was: <70>
+scholarship_creditBoundaries:104 expected: <100> but was: <70>
+BUILD FAILURE
+```
+
+`3.8/15` яг зааг дээр байх ёстой `100`-ыг тест хүлээж, мутант `70`
+буцаасан тул хоёр тест бүртгэв. Дараа нь `git restore
+src/main/java/mn/edu/must/sqat/ScholarshipCalculator.java`-оор эх кодыг
+сэргээв.
+
+### C.2. Мутант 2 — эквивалент (equivalent, баригдахгүй)
+
+`letterGrade()`-ийн эхний шалгалтыг түр `score < 0`-ээс `0 > score` болгов:
+
+```diff
+-        if (score < 0 || score > 100) {
++        if (0 > score || score > 100) {
+```
+
+`mvn test` (`results/mvn-test-equivalent.txt`): **10 тест бүгд PASS,
+BUILD SUCCESS**. Учир нь `score < 0` ба `0 > score` нь математикийн хувьд
+яг ижил утга буцаана — ямар ч оролт дээр зан төлөв өөрчлөгдөхгүй. Ийм
+мутантыг ямар ч тестээр «алж» болохгүй; үүнийг **эквивалент мутант**
+гэнэ. Энэ нь mutation score 100% байсан ч эквивалент мутант бүрэн
+байхгүй гэдгийг батлахгүйг харуулж байна. Мутантыг мөн `git restore`-оор
+буцаав.
+
+### C.3. Эцсийн байдал
+
+`src/main` нь эх starter кодтой яг ижил (`git diff 06994a8 -- src/main`
+хоосон). Эцсийн `mvn clean verify`: **10/10 тест PASS**, JaCoCo
+**25/25 мөр, 41/41 салаа**. Эцсийн PIT: **63/63 killed (100%)**.
+
+---
+
+## Дүгнэлт
+
+1. **Line coverage 100% нь тестийн чанарыг батлахгүй.** Эхний тестүүд бүх
+   мөрийг ажиллуулж 25/25 line, 38/41 branch хүрсэн ч мутацуудын ердөө
+   27% -ийг л барьсан. Шалтгаан нь assertion-ууд сул байсан.
+2. **Mutation score нь assertion-ийн чанарыг хэмждэг.** Ижил оролтууд дээр
+   `assertEquals` ашиглахад (B1) score 27% → 71% болсон; хамралт өөрчлөгдөөгүй.
+3. **Зааг утгын тестүүд үлдсэн мутантуудыг агнав.** `>=`/`>` заагийг
+   шалгах `100/90/80/70/60`, `3.8/3.4/3.0`, `15/12` зэрэг утгуудыг нэмснээр
+   B2-д 63/63 (100%) хүрсэн.
+4. **Эквивалент мутант тестээр баригдахгүй.** `score < 0` → `0 > score`
+   солилт нь зан төлөвийг өөрчлөхгүй тул бүх тест PASS хэвээр байв. Ийм
+   мутантыг score-оос хасах эсвэл «equivalent» гэж үндэслэлтэй тэмдэглэх
+   шаардлагатай.
+5. **PIT нь JaCoCo-той хамт хэрэглэгдэх ёстой.** JaCoCo «код ажилласан уу»,
+   PIT «үр дүн зөв шалгагдсан уу» гэсэн хоёр өөр асуултад хариулдаг.
+
+---
+
+## Хавтасны бүтэц
+
+```
+lab11-pit/
+├── pom.xml
+├── README.md
+├── src/
+│   ├── main/java/mn/edu/must/sqat/ScholarshipCalculator.java
+│   └── test/java/mn/edu/must/sqat/ScholarshipCalculatorTest.java
+├── results/
+│   ├── mvn-verify-start.txt
+│   ├── jacoco-start.csv
+│   ├── pit-start.txt
+│   ├── jacoco-B1.csv
+│   ├── pit-B1.txt
+│   ├── pit-B1-survivors.txt
+│   ├── jacoco-final.csv
+│   ├── pit-B2.txt
+│   ├── mutations-final.xml
+│   ├── mvn-test-manual-mutant.txt
+│   └── mvn-test-equivalent.txt
+└── images/
+    ├── jacoco-start.png
+    ├── pit-start.png
+    ├── pit-B1.png
+    ├── jacoco-final.png
+    └── pit-B2.png
+```
+
+Дахин ажиллуулах:
+
+```bash
+export JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home
+export PATH="$JAVA_HOME/bin:$PATH"
+mvn clean verify
+mvn test-compile org.pitest:pitest-maven:mutationCoverage
+```
